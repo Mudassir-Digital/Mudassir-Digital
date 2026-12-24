@@ -24,4 +24,4 @@ WordPress · Shopify · Wix · Framer · Google Analytics 4 · Search Console ·
 
 ### Let's talk
 
-[Email](mailto:opmudassir882@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mr-mudassir-ui-ux-designer/) · [Instagram](https://www.instagram.com/mr.mudassir882/) · [Facebook](https://www.facebook.com/mr.mudassir882/)
+[Email](mailto:mrmudassir@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mr-mudassir-ui-ux-designer/) · [Instagram](https://www.instagram.com/mr.mudassir882/) · [Facebook](https://www.facebook.com/mr.mudassir882/)
