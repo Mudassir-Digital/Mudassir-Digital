@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 426" role="img" aria-label="Muhammad Mudassir, Digital Marketer &amp; Web Developer" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.q{animation:ty 2.4s steps(37) both}@keyframes ty{from{transform:scaleX(0)}}
+.r{animation:up .7s 2.6s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.m{transform-box:fill-box;transform-origin:left;animation:sw .6s cubic-bezier(.2,.8,.2,1) both}@keyframes sw{from{transform:scaleX(0)}}
+.a{animation-delay:3.4s}.b{animation-delay:3.8s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="838" height="424" rx="18" fill="#080905" stroke="#4a5218" stroke-width="2"/>
+<clipPath id="c"><rect class="q" x="0" y="40" width="640" height="70" style="transform-origin:104px 0"/></clipPath>
+<rect x="40" y="40" width="760" height="70" rx="35" fill="#14170b" stroke="#eef0e6" stroke-width="2"/>
+<g fill="none" stroke="#d4f01e" stroke-width="4" stroke-linecap="round"><circle cx="75" cy="73" r="10"/><path d="M83 81l8 8"/></g>
+<g clip-path="url(#c)"><text x="108" y="84" font-size="27" fill="#eef0e6" font-weight="400" >who can help my business grow online?</text></g>
+<g class="r"><text x="44" y="172" font-size="22" fill="#a9ae9c" font-weight="400" >Marketing  ›  SEO  ›  Websites</text>
+<text x="42" y="240" font-size="64" fill="#d4f01e" font-weight="700" >Muhammad Mudassir</text><text x="44" y="288" font-size="32" fill="#eef0e6" font-weight="600" >Digital Marketer &amp; Web Developer</text>
+<rect class="m a" x="42" y="319" width="234" height="33" fill="#d4f01e"/>
+<rect class="m b" x="42" y="357" width="224" height="33" fill="#d4f01e"/>
+<text x="48" y="344" font-size="25" fill="#080905" font-weight="600" textLength="222">Marketing strategy</text><text x="284" y="344" font-size="25" fill="#eef0e6" font-weight="400" >that starts with research,</text>
+<text x="48" y="382" font-size="25" fill="#080905" font-weight="600" textLength="212">websites and SEO</text><text x="274" y="382" font-size="25" fill="#eef0e6" font-weight="400" >built to turn searches into customers.</text></g></svg>

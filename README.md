@@ -1,23 +1,27 @@
-<p align="center"><img src="header.svg" alt="Hi, I am Muhammad Mudassir. Code, Build, Innovate. Turning Ideas Into Reality" width="100%"></p>
+<img src="./assets/hero.svg" width="100%" alt="Muhammad Mudassir, Digital Marketer &amp; Web Developer">
 
-<p align="center">
-  <img src="role.svg" alt="Full Stack Developer: Web, Open Source, Tech" width="49%">
-  <a href="mailto:opmudassir882@gmail.com"><img src="connect.svg" alt="Let's build something amazing together" width="49%"></a>
-</p>
+Hi, I'm Mudassir, based in Pakistan. Digital marketing is my main work: I research the market, plan the strategy, run it, and improve it from what the results show. I also build the websites those campaigns send people to.
 
-<p align="center">
-  <a href="https://mudassir-digital.github.io/Mudassir-SEO-Expert.github.io/"><img src="site-seo.svg" alt="SEO Expert Site, live website" width="49%"></a>
-  <a href="https://mudassir-digital.github.io/Mudassir-Portfolio-1.0/"><img src="site-portfolio.svg" alt="Portfolio 1.0, live website" width="49%"></a>
-</p>
+<img src="./assets/skills.svg" width="100%" alt="Skill sitemap covering digital marketing, SEO, web development and website security">
 
-<p align="center"><img src="stack.svg" alt="Tech stack: HTML5 / CSS3, JavaScript ES6+, Shopify and Liquid, WordPress, Figma and Adobe XD, GA4 and Search Console, Git and GitHub" width="100%"></p>
+### What I can do for you
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mr-mudassir-ui-ux-designer/"><img src="btn-linkedin.svg" alt="LinkedIn" width="18%"></a>
-  <a href="https://www.instagram.com/mr.mudassir882/"><img src="btn-instagram.svg" alt="Instagram" width="18%"></a>
-  <a href="https://www.facebook.com/mr.mudassir882/"><img src="btn-facebook.svg" alt="Facebook" width="18%"></a>
-  <a href="https://mudassir-digital.github.io/Mudassir-Portfolio-1.0/"><img src="btn-website.svg" alt="Website" width="18%"></a>
-  <a href="mailto:opmudassir882@gmail.com"><img src="btn-email.svg" alt="Email" width="18%"></a>
-</p>
+- **Marketing plan and strategy:** audience and competitor research, channel choice, and a clear plan of action.
+- **SEO:** on-page content and structure, off-page link building, and technical fixes such as speed, indexing and sitemaps.
+- **Websites:** business sites, landing pages and online stores.
+- **Website security:** safe setup, updates, backups and login protection for the sites I build.
 
-<p align="center"><img src="footer.svg" alt="Dream, Code, Grow" width="100%"></p>
+### Platforms
+
+WordPress · Shopify · Wix · Framer · Google Analytics 4 · Search Console · Figma
+
+### Live websites
+
+- [SEO Expert site](https://mudassir-digital.github.io/Mudassir-SEO-Expert.github.io/): my SEO and web services site, built with HTML, CSS and JavaScript. [Code](https://github.com/Mudassir-Digital/Mudassir-SEO-Expert.github.io)
+- [Portfolio 1.0](https://mudassir-digital.github.io/Mudassir-Portfolio-1.0/): a multi-page design and web development portfolio. [Code](https://github.com/Mudassir-Digital/Mudassir-Portfolio-1.0)
+
+<img src="./assets/process.svg" width="100%" alt="How I work: research, plan, build, optimise, grow">
+
+### Let's talk
+
+[Email](mailto:opmudassir882@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mr-mudassir-ui-ux-designer/) · [Instagram](https://www.instagram.com/mr.mudassir882/) · [Facebook](https://www.facebook.com/mr.mudassir882/)
